@@ -1,23 +1,39 @@
 # ==============================================================================
-# my_replica.cnf - [Plantilla Base: Rol 4 - MySQL Replica GTID]
+# my_replica.cnf - Rol 4: MySQL Replica GTID
 # ==============================================================================
+
 [mysqld]
+
+# Identificacion del servidor
 server-id = 2
 
-# TODO [Rol 4]: Configuracion GTID y relay-log para replicacion desde mysql-maste
+# Replicacion basada en GTID
 gtid_mode = ON
 enforce_gtid_consistency = ON
 log_bin = mysql-bin
 binlog_format = ROW
-relay_log = mysql-relay-bin
 log_replica_updates = ON
 
-# TODO [Rol 4]: Nota sobre super_read_only:
-# Si activas read_only/super_read_only antes de inicializar un volumen nuevo,
-# el entrypoint de mysql:8.0 fallara al crear el usuario root. Aplicalo con
-# SET PERSIST tras inicializar el volumen en db_up.sh.
+# Registro y recuperacion de la replicacion
+relay_log = mysql-relay-bin
+relay_log_recovery = ON
+sync_relay_log = 1
 
+# Durabilidad de las transacciones
+sync_binlog = 1
+innodb_flush_log_at_trx_commit = 1
+
+# Gestion de almacenamiento y E/S
+innodb_flush_method = O_DIRECT
+innodb_buffer_pool_size = 512M
+
+# Conexiones e hilos de entrada/salida
 max_connections = 200
 innodb_read_io_threads = 4
 innodb_write_io_threads = 4
+
+# Configuracion de red
 skip-name-resolve
+
+# read_only y super_read_only se activan mediante db_up.sh
+# despues de inicializar correctamente el volumen.
