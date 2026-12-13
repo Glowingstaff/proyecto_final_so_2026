@@ -27,14 +27,14 @@ case "$MODE" in
     echo "[falla:mysql] TODO: implementar failover GTID de mysql-master."
     ;;
   oom_high)
-    # TODO [Rol 3 / Rol 6]: Reducir memory.high en /sys/fs/cgroup/... de redis-master bajo carga
+    # Implementacion [Rol 3]: Reducir memory.high en /sys/fs/cgroup/... de redis-master bajo carga
     # y registrar degradacion p99 + /proc/pressure/memory (PSI) sin muerte del proceso
-    echo "[falla:oom_high] TODO: implementar prueba de degradacion memory.high + PSI."
+    bash "$(dirname "$0")/redis_oom.sh" oom_high
     ;;
   oom_max)
-    # TODO [Rol 3 / Rol 6]: Fijar memory.max (y swap.max=0) en redis-master, superar el limite
+    # Implementacion [Rol 3]: Fijar memory.max (y swap.max=0) en redis-master, superar el limite
     # y capturar la intervencion del OOM Killer en 'dmesg -T | grep -i -E "oom|killed"'
-    echo "[falla:oom_max] TODO: implementar prueba de muerte OOM Killer."
+    bash "$(dirname "$0")/redis_oom.sh" oom_max
     ;;
   restore)
     # TODO [Rol 6]: Restaurar todo el stack llamando a db_up.sh, cache_up.sh y stack_up.sh
