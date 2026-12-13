@@ -1,0 +1,3 @@
+GTID objetivo: 3bda6352-f50b-11f1-aad1-c2174246c731:1-16363
+Resultado de espera: 0
+Tiempo de espera: 110 segundos

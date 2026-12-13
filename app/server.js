@@ -82,6 +82,7 @@ function startWorker() {
     }
   });
 
+  const useMysqlSsl = (process.env.MYSQL_SSL || 'true').toLowerCase() !== 'false';
   const dbConfigBase = {
     port: parseInt(process.env.MYSQL_PORT || '3306', 10),
     user: process.env.MYSQL_USER || 'appuser',
@@ -90,7 +91,8 @@ function startWorker() {
     waitForConnections: true,
     connectionLimit: 25,
     queueLimit: 0,
-    connectTimeout: 700
+    connectTimeout: 1500,
+    ...(useMysqlSsl ? { ssl: { rejectUnauthorized: false } } : {})
   };
 
   const mysqlPrimaryHost = process.env.MYSQL_PRIMARY_HOST || 'mysql-master';

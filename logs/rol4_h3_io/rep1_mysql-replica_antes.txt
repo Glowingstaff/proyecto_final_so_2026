@@ -1,0 +1,6 @@
+Variable_name	Value
+Innodb_buffer_pool_read_requests	25328
+Innodb_buffer_pool_reads	904
+Innodb_data_fsyncs	688
+Innodb_data_reads	932
+Innodb_data_writes	1564

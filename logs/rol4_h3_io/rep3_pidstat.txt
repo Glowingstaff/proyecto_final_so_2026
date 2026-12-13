@@ -1,0 +1,145 @@
+Linux 7.0.0-44-generic (so-ha-prod) 	12/12/2026 	_x86_64_	(4 CPU)
+
+11:47:21 PM   UID       PID   kB_rd/s   kB_wr/s kB_ccwr/s iodelay  Command
+11:47:22 PM   999      5005      0.00      0.00      0.00       0  mysqld
+11:47:22 PM   999      5339      0.00      0.00      0.00       0  mysqld
+
+11:47:22 PM   UID       PID   kB_rd/s   kB_wr/s kB_ccwr/s iodelay  Command
+11:47:23 PM   999      5005      0.00      0.00      0.00       0  mysqld
+11:47:23 PM   999      5339      0.00      0.00      0.00       0  mysqld
+
+11:47:23 PM   UID       PID   kB_rd/s   kB_wr/s kB_ccwr/s iodelay  Command
+11:47:24 PM   999      5005      0.00   7224.00      0.00       0  mysqld
+11:47:24 PM   999      5339      0.00   3280.00      0.00       0  mysqld
+
+11:47:24 PM   UID       PID   kB_rd/s   kB_wr/s kB_ccwr/s iodelay  Command
+11:47:25 PM   999      5005      0.00   5532.00      0.00       0  mysqld
+11:47:25 PM   999      5339      0.00   2228.00      0.00       0  mysqld
+
+11:47:25 PM   UID       PID   kB_rd/s   kB_wr/s kB_ccwr/s iodelay  Command
+11:47:26 PM   999      5005      0.00   4204.00      0.00       0  mysqld
+11:47:26 PM   999      5339      0.00   2572.00      0.00       0  mysqld
+
+11:47:26 PM   UID       PID   kB_rd/s   kB_wr/s kB_ccwr/s iodelay  Command
+11:47:27 PM   999      5005      0.00   4356.00      0.00       0  mysqld
+11:47:27 PM   999      5339      0.00   2684.00      0.00       0  mysqld
+
+11:47:27 PM   UID       PID   kB_rd/s   kB_wr/s kB_ccwr/s iodelay  Command
+11:47:28 PM   999      5005      0.00   4532.00      0.00       0  mysqld
+11:47:28 PM   999      5339      0.00   2684.00      0.00       0  mysqld
+
+11:47:28 PM   UID       PID   kB_rd/s   kB_wr/s kB_ccwr/s iodelay  Command
+11:47:29 PM   999      5005      0.00   4160.00      0.00       0  mysqld
+11:47:29 PM   999      5339      0.00   2440.00      0.00       0  mysqld
+
+11:47:29 PM   UID       PID   kB_rd/s   kB_wr/s kB_ccwr/s iodelay  Command
+11:47:30 PM   999      5005      0.00   4100.00      0.00       0  mysqld
+11:47:30 PM   999      5339      0.00   2536.00      0.00       0  mysqld
+
+11:47:30 PM   UID       PID   kB_rd/s   kB_wr/s kB_ccwr/s iodelay  Command
+11:47:31 PM   999      5005      0.00   4652.00      0.00       0  mysqld
+11:47:31 PM   999      5339      0.00   2748.00      0.00       0  mysqld
+
+11:47:31 PM   UID       PID   kB_rd/s   kB_wr/s kB_ccwr/s iodelay  Command
+11:47:32 PM   999      5005      0.00   4192.00      0.00       0  mysqld
+11:47:32 PM   999      5339      0.00   2472.00      0.00       0  mysqld
+
+11:47:32 PM   UID       PID   kB_rd/s   kB_wr/s kB_ccwr/s iodelay  Command
+11:47:33 PM   999      5005      0.00   5460.00      0.00       0  mysqld
+11:47:33 PM   999      5339      0.00   2548.00      0.00       0  mysqld
+
+11:47:33 PM   UID       PID   kB_rd/s   kB_wr/s kB_ccwr/s iodelay  Command
+11:47:34 PM   999      5005      0.00   5320.00      0.00       0  mysqld
+11:47:34 PM   999      5339      0.00   2408.00      0.00       0  mysqld
+
+11:47:34 PM   UID       PID   kB_rd/s   kB_wr/s kB_ccwr/s iodelay  Command
+11:47:35 PM   999      5005      0.00   4740.00      0.00       0  mysqld
+11:47:35 PM   999      5339      0.00   1996.00      0.00       0  mysqld
+
+11:47:35 PM   UID       PID   kB_rd/s   kB_wr/s kB_ccwr/s iodelay  Command
+11:47:36 PM   999      5005      0.00   3752.00      0.00       0  mysqld
+11:47:36 PM   999      5339      0.00   1432.00      0.00       0  mysqld
+
+11:47:36 PM   UID       PID   kB_rd/s   kB_wr/s kB_ccwr/s iodelay  Command
+11:47:37 PM   999      5005      0.00   4320.00      0.00       0  mysqld
+11:47:37 PM   999      5339      0.00   1648.00      0.00       0  mysqld
+
+11:47:37 PM   UID       PID   kB_rd/s   kB_wr/s kB_ccwr/s iodelay  Command
+11:47:38 PM   999      5005      0.00   5380.00      0.00       0  mysqld
+11:47:38 PM   999      5339      0.00   2356.00      0.00       0  mysqld
+
+11:47:38 PM   UID       PID   kB_rd/s   kB_wr/s kB_ccwr/s iodelay  Command
+11:47:39 PM   999      5005      0.00   5100.00      0.00       0  mysqld
+11:47:39 PM   999      5339      0.00   2156.00      0.00       0  mysqld
+
+11:47:39 PM   UID       PID   kB_rd/s   kB_wr/s kB_ccwr/s iodelay  Command
+11:47:40 PM   999      5005      0.00   4972.00      0.00       0  mysqld
+11:47:40 PM   999      5339      0.00   2032.00      0.00       0  mysqld
+
+11:47:40 PM   UID       PID   kB_rd/s   kB_wr/s kB_ccwr/s iodelay  Command
+11:47:41 PM   999      5005      0.00   4542.57      0.00       0  mysqld
+11:47:41 PM   999      5339      0.00   1825.74      0.00       0  mysqld
+
+11:47:41 PM   UID       PID   kB_rd/s   kB_wr/s kB_ccwr/s iodelay  Command
+11:47:42 PM   999      5005      0.00   4888.00      0.00       0  mysqld
+11:47:42 PM   999      5339      0.00   1980.00      0.00       0  mysqld
+
+11:47:42 PM   UID       PID   kB_rd/s   kB_wr/s kB_ccwr/s iodelay  Command
+11:47:43 PM   999      5005      0.00   4960.00      0.00       0  mysqld
+11:47:43 PM   999      5339      0.00   2064.00      0.00       0  mysqld
+
+11:47:43 PM   UID       PID   kB_rd/s   kB_wr/s kB_ccwr/s iodelay  Command
+11:47:44 PM   999      5005      0.00   4816.00      0.00       0  mysqld
+11:47:44 PM   999      5339      0.00   2204.00      0.00       0  mysqld
+
+11:47:44 PM   UID       PID   kB_rd/s   kB_wr/s kB_ccwr/s iodelay  Command
+11:47:45 PM   999      5005      0.00   4464.00      0.00       0  mysqld
+11:47:45 PM   999      5339      0.00   2332.00      0.00       0  mysqld
+
+11:47:45 PM   UID       PID   kB_rd/s   kB_wr/s kB_ccwr/s iodelay  Command
+11:47:46 PM   999      5005      0.00   4240.00      0.00       0  mysqld
+11:47:46 PM   999      5339      0.00   2220.00      0.00       0  mysqld
+
+11:47:46 PM   UID       PID   kB_rd/s   kB_wr/s kB_ccwr/s iodelay  Command
+11:47:47 PM   999      5005      0.00   4560.00      0.00       0  mysqld
+11:47:47 PM   999      5339      0.00   2360.00      0.00       0  mysqld
+
+11:47:47 PM   UID       PID   kB_rd/s   kB_wr/s kB_ccwr/s iodelay  Command
+11:47:48 PM   999      5005      0.00   4944.00      0.00       0  mysqld
+11:47:48 PM   999      5339      0.00   2496.00      0.00       0  mysqld
+
+11:47:48 PM   UID       PID   kB_rd/s   kB_wr/s kB_ccwr/s iodelay  Command
+11:47:49 PM   999      5005      0.00   4744.00      0.00       0  mysqld
+11:47:49 PM   999      5339      0.00   2352.00      0.00       0  mysqld
+
+11:47:49 PM   UID       PID   kB_rd/s   kB_wr/s kB_ccwr/s iodelay  Command
+11:47:50 PM   999      5005      0.00   4400.00      0.00       0  mysqld
+11:47:50 PM   999      5339      0.00   2076.00      0.00       0  mysqld
+
+11:47:50 PM   UID       PID   kB_rd/s   kB_wr/s kB_ccwr/s iodelay  Command
+11:47:51 PM   999      5005      0.00   4984.00      0.00       0  mysqld
+11:47:51 PM   999      5339      0.00   2316.00      0.00       0  mysqld
+
+11:47:51 PM   UID       PID   kB_rd/s   kB_wr/s kB_ccwr/s iodelay  Command
+11:47:52 PM   999      5005      0.00   5556.00      0.00       0  mysqld
+11:47:52 PM   999      5339      0.00   2484.00      0.00       0  mysqld
+
+11:47:52 PM   UID       PID   kB_rd/s   kB_wr/s kB_ccwr/s iodelay  Command
+11:47:53 PM   999      5005      0.00   4940.00      0.00       0  mysqld
+11:47:53 PM   999      5339      0.00   2168.00      0.00       0  mysqld
+
+11:47:53 PM   UID       PID   kB_rd/s   kB_wr/s kB_ccwr/s iodelay  Command
+11:47:54 PM   999      5005      0.00   2520.00      0.00       0  mysqld
+11:47:54 PM   999      5339      0.00   2100.00      0.00       0  mysqld
+
+11:47:54 PM   UID       PID   kB_rd/s   kB_wr/s kB_ccwr/s iodelay  Command
+11:47:55 PM   999      5005      0.00   2084.00      0.00       0  mysqld
+11:47:55 PM   999      5339      0.00   2932.00      0.00       0  mysqld
+
+11:47:55 PM   UID       PID   kB_rd/s   kB_wr/s kB_ccwr/s iodelay  Command
+11:47:56 PM   999      5005      0.00   5636.00      0.00       0  mysqld
+11:47:56 PM   999      5339      0.00   2972.00      0.00       0  mysqld
+
+Average:      UID       PID   kB_rd/s   kB_wr/s kB_ccwr/s iodelay  Command
+Average:      999      5005      0.00   4407.88      0.00       0  mysqld
+Average:      999      5339      0.00   2202.80      0.00       0  mysqld

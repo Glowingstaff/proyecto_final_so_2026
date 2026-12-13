@@ -1,0 +1,8 @@
+# Sentinel
+sentinel_masters:1
+sentinel_tilt:1
+sentinel_tilt_since_seconds:8
+sentinel_running_scripts:0
+sentinel_scripts_queue_length:0
+sentinel_simulate_failure_flags:0
+master0:name=mymaster,status=ok,address=redis-master:6379,slaves=1,sentinels=3

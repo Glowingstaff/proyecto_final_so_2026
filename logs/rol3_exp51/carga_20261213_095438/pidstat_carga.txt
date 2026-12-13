@@ -1,0 +1,14 @@
+Linux 7.0.0-48-generic (so-ha-prod-VirtualBox) 	12/13/2026 	_x86_64_	(4 CPU)
+
+09:54:48 AM   UID       PID   kB_rd/s   kB_wr/s kB_ccwr/s iodelay  Command
+09:54:49 AM   999      4818      0.00      0.00      0.00       0  redis-server
+09:54:50 AM   999      4818      0.00      0.00      0.00       0  redis-server
+09:54:51 AM   999      4818      4.00  20272.00      0.00       0  redis-server
+09:54:52 AM   999      4818      0.00      0.00      0.00       0  redis-server
+09:54:53 AM   999      4818      0.00      0.00      0.00       0  redis-server
+09:54:54 AM   999      4818      0.00      0.00      0.00       0  redis-server
+09:54:55 AM   999      4818      0.00      0.00      0.00       0  redis-server
+09:54:56 AM   999      4818      0.00      0.00      0.00       0  redis-server
+09:54:57 AM   999      4818      0.00      0.00      0.00       0  redis-server
+09:54:58 AM   999      4818      0.00      0.00      0.00       0  redis-server
+Average:      999      4818      0.40   2023.15      0.00       0  redis-server

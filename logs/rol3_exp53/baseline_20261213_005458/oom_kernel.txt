@@ -1,0 +1,5 @@
+[Sun Dec 13 00:22:13 2026] systemd[1]: Listening on systemd-oomd.socket - Userspace Out-Of-Memory (OOM) Killer Socket.
+[Sun Dec 13 00:34:11 2026] rcu: 	Unless rcu_preempt kthread gets sufficient CPU time, OOM is now expected behavior.
+[Sun Dec 13 00:58:13 2026] rcu: 	Unless rcu_preempt kthread gets sufficient CPU time, OOM is now expected behavior.
+[Sun Dec 13 00:58:13 2026] systemd[1]: systemd-oomd.service: Watchdog timeout (limit 3min)!
+[Sun Dec 13 00:58:13 2026] systemd[1]: systemd-oomd.service: Killing process 5973 (systemd-oomd) with signal SIGABRT.
