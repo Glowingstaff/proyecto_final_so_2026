@@ -1,0 +1,2 @@
+worker	escrituras	lecturas
+1	1522	1522

@@ -1,0 +1,2 @@
+worker	escrituras	lecturas
+2	1233	1233
