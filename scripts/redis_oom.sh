@@ -13,6 +13,10 @@ case "$MODE" in
 esac
 
 NODE="redis-master"
+REQUESTS="${REDIS_N:-60000}"
+CLIENTS="${REDIS_C:-10}"
+KEY_RANGE="${REDIS_R:-60000}"
+BENCH_TIMEOUT="${REDIS_TIMEOUT:-60}"
 ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 OUT="$ROOT_DIR/logs/rol3_exp53/${MODE}_$(date +%Y%m%d_%H%M%S)"
 mkdir -p "$OUT"
@@ -38,8 +42,10 @@ ROLE="$(timeout 5s redis-cli -h "$IP" --raw ROLE | sed -n '1p')"
 }
 
 sudo -v
+START_EPOCH="$(date +%s)"
 
 OLD_HIGH="$(cat "$CG/memory.high")"
+OLD_LOW="$(cat "$CG/memory.low")"
 OLD_MAX="$(cat "$CG/memory.max")"
 OLD_SWAP="$(cat "$CG/memory.swap.max")"
 
@@ -51,6 +57,11 @@ write_cg() {
     printf '%s\n' "$2" | sudo tee "$CG/$1" >/dev/null
 }
 
+clean_keys() {
+    timeout 30s redis-cli -h "$IP" --scan --pattern "rol3:exp53:*" |
+        xargs -r -n 100 timeout 10s redis-cli -h "$IP" UNLINK
+}
+
 cleanup() {
     if [[ -n "$SAMPLER" ]]; then
         kill "$SAMPLER" 2>/dev/null || true
@@ -60,6 +71,7 @@ cleanup() {
     if [[ -d "$CG" ]]; then
         write_cg memory.max "$OLD_MAX" || true
         write_cg memory.high "$OLD_HIGH" || true
+        write_cg memory.low "$OLD_LOW" || true
         write_cg memory.swap.max "$OLD_SWAP" || true
     fi
 
@@ -89,6 +101,7 @@ snapshot() {
         "$NODE" || true
 }
 
+clean_keys > "$OUT/limpieza_previa.txt"
 snapshot > "$OUT/antes.txt"
 
 echo "Escenario: $MODE"
@@ -100,6 +113,7 @@ echo "Resultados: $OUT"
 timeout 5s redis-cli -h "$IP" CONFIG SET maxmemory-policy noeviction
 
 write_cg memory.swap.max 0
+write_cg memory.low 0
 
 case "$MODE" in
     baseline)
@@ -127,13 +141,13 @@ SAMPLER=$!
 echo "Iniciando carga controlada..."
 
 set +e
-timeout 60s redis-benchmark \
+timeout "${BENCH_TIMEOUT}s" redis-benchmark \
     -h "$IP" -p 6379 \
-    -n 60000 -c 10 -r 60000 -d 4096 \
+    -n "$REQUESTS" -c "$CLIENTS" -r "$KEY_RANGE" -d 4096 \
     --csv SET 'rol3:exp53:__rand_int__' \
     "$(head -c 4096 /dev/zero | tr '\000' 'x')" \
     2>"$OUT/benchmark_error.txt" \
-    | tee "$OUT/benchmark.csv"
+    | tee "$OUT/benchmark.csv" | cut -d, -f2-8
 
 RC=${PIPESTATUS[0]}
 set -e
@@ -145,8 +159,19 @@ snapshot | tee "$OUT/despues.txt"
 sudo dmesg -T | grep -iE 'oom|killed process|out of memory' \
     | tail -n 30 > "$OUT/oom_kernel.txt" || true
 
+sudo journalctl -k -b --since "@$START_EPOCH" --no-pager > "$OUT/kernel_ventana.txt" || true
 echo "===== Eventos OOM ====="
 cat "$OUT/oom_kernel.txt"
 
 echo "Codigo benchmark: $RC"
 echo "Resultados guardados en: $OUT"
+
+if [[ "$RC" -eq 0 && -s "$OUT/benchmark.csv" ]]; then
+    echo "Benchmark finalizado."
+elif [[ "$MODE" == "oom_max" ]] && \
+    [[ "$(timeout 5s docker inspect -f '{{.State.OOMKilled}}' "$NODE")" == "true" ]]; then
+    echo "OOM Killer confirmado por Docker."
+else
+    echo "AVISO: benchmark incompleto o fallido."
+    exit 1
+fi
