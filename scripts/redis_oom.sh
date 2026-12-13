@@ -124,7 +124,7 @@ case "$MODE" in
         ;;
     oom_max)
         write_cg memory.high max
-        write_cg memory.max 50331648
+        write_cg memory.max 33554432
         ;;
 esac
 
