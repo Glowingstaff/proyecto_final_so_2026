@@ -1,0 +1,4 @@
+escenario,rep,disco,duracion_s,r_ios,w_ios,r_await_ms,w_await_ms,util_pct,iostat_muestras,iostat_util_max_pct
+exp52_3rep,1,sda,13.472,2,19,2.50,2.05,0.28,6,1.50
+exp52_3rep,2,sda,5.066,0,2,0.00,3.00,0.06,5,0.30
+exp52_3rep,3,sda,5.331,0,9,0.00,3.56,0.11,5,0.60

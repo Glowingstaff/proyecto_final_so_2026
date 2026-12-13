@@ -1,0 +1,32 @@
+# Resumen exp52_3rep - 2026-12-11 19:42:11 EST
+host=so-ha-prod kernel=7.0.0-44-generic commit=5b7b555
+url=http://127.0.0.1:8080/api/datos?id=1&work=12000 c=40 n=1200 reps=3
+
+## Tabla 5.3 - carga HTTP (hey)
+rep             req/s      prom_ms     p50_ms     p95_ms     p99_ms  errores
+1               89.07       384.68     170.50    2457.60    6080.00        0
+2              236.87       159.56     153.50     297.30     362.30        0
+3              225.10       170.24     166.90     298.60     361.60        0
+Promedio       183.68       238.16     163.63    1017.83    2267.97        0
+p99 maximo entre repeticiones: 6080.00 ms | errores totales: 0
+
+## Tabla 5.4 - cgroups v2 (suma de deltas en las 3 reps; memoria y pids = maximo observado)
+contenedor     nr_throttled   throttled_usec memory_max_MiB   pids_max cpu.max
+app-1                   226         53221126           62.9         29 "100000 100000"
+app-2                   171         41219587           61.0         29 "100000 100000"
+app-3                   225         47070179           65.2         29 "100000 100000"
+mysql-master              0                0          451.2         77 "150000 100000"
+nginx-assets              0                0            3.3          3 "50000 100000"
+nginx-lb                  0                0            6.7          5 "100000 100000"
+redis-master            243                0            8.3          8 "75000 100000"
+
+## Disco sda (deltas de /proc/diskstats por rep, como iostat -dx)
+rep           r_ios    w_ios   r_await_ms   w_await_ms    %util
+1                 2       19         2.50         2.05     0.28
+2                 0        2         0.00         3.00     0.06
+3                 0        9         0.00         3.56     0.11
+Promedio                             0.83         2.87     0.15  (%util max 0.28)
+
+## redis-benchmark (promedio de las reps)
+SET           24263 req/s   p99=27.927 ms
+GET           46274 req/s   p99=17.119 ms
