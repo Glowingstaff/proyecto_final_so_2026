@@ -1,0 +1,27 @@
+Fecha: 2026-12-13T01:15:59-05:00
+===== memory.current =====
+50126848
+===== memory.low =====
+0
+===== memory.high =====
+50331648
+===== memory.max =====
+536870912
+===== memory.swap.max =====
+0
+===== memory.events =====
+low 0
+high 140
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+sock_throttled 5
+===== memory.pressure =====
+some avg10=0.00 avg60=0.00 avg300=0.00 total=13306
+full avg10=0.00 avg60=0.00 avg300=0.00 total=13306
+===== PSI global =====
+some avg10=0.00 avg60=0.00 avg300=0.00 total=10589
+full avg10=0.00 avg60=0.00 avg300=0.00 total=8792
+===== Docker =====
+Running=true ExitCode=0 OOMKilled=false

@@ -1,0 +1,128 @@
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: redis-server invoked oom-killer: gfp_mask=0x101cca(GFP_HIGHUSER_MOVABLE|__GFP_WRITE), order=0, oom_score_adj=400
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: CPU: 0 UID: 999 PID: 18173 Comm: redis-server Tainted: G        W  OE       7.0.0-48-generic #48-Ubuntu PREEMPT(lazy)
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: Tainted: [W]=WARN, [O]=OOT_MODULE, [E]=UNSIGNED_MODULE
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: Hardware name: innotek GmbH VirtualBox/VirtualBox, BIOS VirtualBox 12/01/2006
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: Call Trace:
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel:  <TASK>
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel:  show_stack+0x49/0x60
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel:  dump_stack_lvl+0x5f/0x90
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel:  dump_stack+0x10/0x18
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel:  dump_header+0x48/0x1c7
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel:  oom_kill_process.cold+0x8/0xac
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel:  out_of_memory+0xff/0x2b0
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel:  mem_cgroup_out_of_memory+0xc8/0xe0
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel:  try_charge_memcg+0x3d1/0x630
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel:  charge_memcg+0x34/0x80
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel:  __mem_cgroup_charge+0x2f/0xa0
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel:  filemap_add_folio+0x5e/0x220
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel:  __filemap_get_folio_mpol+0x1cf/0x340
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel:  ext4_da_write_begin+0x145/0x320
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel:  generic_perform_write+0x13b/0x2c0
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel:  ext4_buffered_write_iter+0x75/0x150
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel:  ext4_file_write_iter+0xaf/0x110
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel:  vfs_write+0x25b/0x490
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel:  ksys_write+0x71/0xf0
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel:  __x64_sys_write+0x19/0x30
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel:  x64_sys_call+0x22f/0x2390
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel:  do_syscall_64+0x105/0x580
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel:  ? arch_exit_to_user_mode_prepare.isra.0+0xd/0x100
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel:  ? irqentry_exit+0x97/0x6f0
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel:  ? clear_bhb_loop+0x70/0xc0
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel:  ? clear_bhb_loop+0x70/0xc0
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel:  ? clear_bhb_loop+0x70/0xc0
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel:  entry_SYSCALL_64_after_hwframe+0x76/0x7e
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: RIP: 0033:0x7ca9a0ca6341
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: Code: c3 8b 07 85 c0 75 24 49 89 fb 48 89 f0 48 89 d7 48 89 ce 4c 89 c2 4d 89 ca 4c 8b 44 24 08 4c 8b 4c 24 10 4c 89 5c 24 08 0f 05 <c3> e9 ea d8 ff ff 41 54 b8 02 00 00 00 55 48 89 f5 be 00 88 08 00
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: RSP: 002b:00007fff33019368 EFLAGS: 00000246 ORIG_RAX: 0000000000000001
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: RAX: ffffffffffffffda RBX: 0000000000000001 RCX: 00007ca9a0ca6341
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: RDX: 0000000000005104 RSI: 00007ca9a03e8005 RDI: 000000000000000f
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: RBP: 00007ca9a069dae0 R08: 0000000000000000 R09: 0000000000000000
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: R10: 0000000000000000 R11: 0000000000000246 R12: 00007ca9a03e8005
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: R13: 0000000000000000 R14: 000058bd5ce78400 R15: 0000000000000000
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel:  </TASK>
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: memory: usage 32776kB, limit 32768kB, failcnt 102
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: swap: usage 0kB, limit 0kB, failcnt 0
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: Memory cgroup stats for /system.slice/docker-ad8223c09f2a7cda7b8891113d59983d3aac1e417c871e932a1d7a344a23cd43.scope:
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: anon 28495872
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: file 4210688
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: kernel 856064
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: kernel_stack 147456
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: pagetables 196608
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: sec_pagetables 0
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: percpu 2136
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: sock 0
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: vmalloc 16384
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: shmem 0
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: zswap 0
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: zswapped 0
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: file_mapped 0
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: file_dirty 40960
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: file_writeback 4173824
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: swapcached 0
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: anon_thp 0
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: file_thp 0
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: shmem_thp 0
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: inactive_anon 1773568
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: active_anon 26611712
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: inactive_file 4210688
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: active_file 0
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: unevictable 0
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: slab_reclaimable 202248
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: slab_unreclaimable 283096
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: slab 485344
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: hugetlb 0
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: workingset_refault_anon 0
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: workingset_refault_file 22
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: workingset_activate_anon 0
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: workingset_activate_file 8
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: workingset_restore_anon 0
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: workingset_restore_file 1
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: workingset_nodereclaim 0
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: pgdemote_kswapd 0
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: pgdemote_direct 0
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: pgdemote_khugepaged 0
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: pgdemote_proactive 0
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: pgpromote_success 0
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: pgscan 49805
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: pgsteal 1752
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: pswpin 0
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: pswpout 0
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: pgscan_kswapd 0
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: pgscan_direct 49748
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: pgscan_khugepaged 0
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: pgscan_proactive 57
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: pgsteal_kswapd 0
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: pgsteal_direct 1729
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: pgsteal_khugepaged 0
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: pgsteal_proactive 23
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: pgfault 75324
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: pgmajfault 2
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: pgrefill 1
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: pgactivate 47842
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: pgdeactivate 0
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: pglazyfree 0
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: pglazyfreed 0
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: swpin_zero 0
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: swpout_zero 0
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: zswpin 0
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: zswpout 0
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: zswpwb 0
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: thp_fault_alloc 0
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: thp_collapse_alloc 0
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: thp_swpout 0
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: thp_swpout_fallback 0
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: numa_pages_migrated 0
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: numa_pte_updates 0
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: numa_hint_faults 0
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: Memory cgroup min protection 0kB -- low protection 0kB
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: Tasks state (memory values in pages):
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: [  pid  ]   uid  tgid total_vm      rss rss_anon rss_file rss_shmem pgtables_bytes swapents oom_score_adj name
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: [  18173]   999 18173    20219     8578     6957     1621         0   192512        0           400 redis-server
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: oom-kill:constraint=CONSTRAINT_MEMCG,nodemask=(null),cpuset=docker-ad8223c09f2a7cda7b8891113d59983d3aac1e417c871e932a1d7a344a23cd43.scope,mems_allowed=0,oom_memcg=/system.slice/docker-ad8223c09f2a7cda7b8891113d59983d3aac1e417c871e932a1d7a344a23cd43.scope,task_memcg=/system.slice/docker-ad8223c09f2a7cda7b8891113d59983d3aac1e417c871e932a1d7a344a23cd43.scope,task=redis-server,pid=18173,uid=999
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: Memory cgroup out of memory: Killed process 18173 (redis-server) total-vm:80876kB, anon-rss:27828kB, file-rss:6484kB, shmem-rss:0kB, UID:999 pgtables:188kB oom_score_adj:400
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: br-d0a4c770bc97: port 1(veth8da48a0) entered disabled state
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: veth4470fb8: renamed from eth0
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: br-d0a4c770bc97: port 1(veth8da48a0) entered disabled state
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: veth8da48a0 (unregistering): left allmulticast mode
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: veth8da48a0 (unregistering): left promiscuous mode
+Dec 13 01:27:20 so-ha-prod-VirtualBox kernel: br-d0a4c770bc97: port 1(veth8da48a0) entered disabled state
