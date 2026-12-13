@@ -1,0 +1,115 @@
+[cache_up] VM detectada: 4 vCPUs | 5408 MB RAM
+redis_master_data
+redis_replica_data
+redis_master_data
+redis_replica_data
+[cache_up] Desplegando redis-master...
+ad8223c09f2a7cda7b8891113d59983d3aac1e417c871e932a1d7a344a23cd43
+[OK] redis-master disponible.
+[cache_up] Desplegando redis-replica...
+8c71a116c1e91c45dfc4e313bff2b3f4d847d66029812180b9af9e2526ea681c
+[OK] redis-replica disponible.
+[cache_up] Esperando replicacion...
+redis_sentinel_1_data
+[cache_up] Desplegando redis-sentinel-1...
+27bb0a6c1459aa2ead2a4e71777c530ab9e249b1c509134f34aa4e4071c150c5
+[OK] redis-sentinel-1 disponible.
+redis_sentinel_2_data
+[cache_up] Desplegando redis-sentinel-2...
+eea4a2c50c55e70ab843c4a4e9580fb400573cb7e697cb4bf2785e992ee009f6
+[OK] redis-sentinel-2 disponible.
+redis_sentinel_3_data
+[cache_up] Desplegando redis-sentinel-3...
+d9488b1673f7659052d2f59b260a226b9695ae9240eb936c0615a3b9741bd6d1
+[OK] redis-sentinel-3 disponible.
+[cache_up] Verificando quorum...
+===== REDIS MASTER =====
+# Replication
+role:master
+connected_slaves:1
+slave0:ip=redis-replica,port=6379,state=online,offset=160,lag=7
+master_failover_state:no-failover
+master_replid:a63b2523287e18c497a73ec44a06d7ea987b4152
+master_replid2:0000000000000000000000000000000000000000
+master_repl_offset:7983
+second_repl_offset:-1
+repl_backlog_active:1
+repl_backlog_size:1048576
+repl_backlog_first_byte_offset:1
+repl_backlog_histlen:7983
+===== REDIS REPLICA =====
+# Replication
+role:slave
+master_host:redis-master
+master_port:6379
+master_link_status:up
+master_last_io_seconds_ago:1
+master_sync_in_progress:0
+slave_read_repl_offset:8394
+slave_repl_offset:8394
+slave_priority:100
+slave_read_only:1
+replica_announced:1
+connected_slaves:0
+master_failover_state:no-failover
+master_replid:a63b2523287e18c497a73ec44a06d7ea987b4152
+master_replid2:0000000000000000000000000000000000000000
+master_repl_offset:8394
+second_repl_offset:-1
+repl_backlog_active:1
+repl_backlog_size:1048576
+repl_backlog_first_byte_offset:1
+repl_backlog_histlen:8394
+===== SENTINEL MASTER =====
+name
+mymaster
+ip
+redis-master
+port
+6379
+runid
+715ede76045a5801d1457138d975700427a333d7
+flags
+master
+link-pending-commands
+0
+link-refcount
+1
+last-ping-sent
+0
+last-ok-ping-reply
+958
+last-ping-reply
+958
+down-after-milliseconds
+2000
+info-refresh
+1444
+role-reported
+master
+role-reported-time
+11497
+config-epoch
+0
+num-slaves
+1
+num-other-sentinels
+2
+quorum
+2
+failover-timeout
+5000
+parallel-syncs
+1
+===== SENTINEL QUORUM =====
+OK 3 usable Sentinels. Quorum and failover authorization can be reached
+OK 3 usable Sentinels. Quorum and failover authorization can be reached
+OK 3 usable Sentinels. Quorum and failover authorization can be reached
+===== CONTENEDORES REDIS =====
+NAMES              STATUS          IMAGE
+redis-sentinel-3   Up 11 seconds   redis:7-alpine
+redis-sentinel-2   Up 12 seconds   redis:7-alpine
+redis-sentinel-1   Up 14 seconds   redis:7-alpine
+redis-replica      Up 21 seconds   redis:7-alpine
+redis-master       Up 21 seconds   redis:7-alpine
+[OK] Redis HA desplegado correctamente.

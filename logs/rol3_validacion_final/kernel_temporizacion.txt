@@ -1,0 +1,15 @@
+Dec 13 09:45:59 so-ha-prod-VirtualBox kernel: clocksource: kvm-clock: mask: 0xffffffffffffffff max_cycles: 0x1cd42e4dffb, max_idle_ns: 881590591483 ns
+Dec 13 09:45:59 so-ha-prod-VirtualBox kernel: clocksource: refined-jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 1910969940391419 ns
+Dec 13 09:45:59 so-ha-prod-VirtualBox kernel: clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 1911260446275000 ns
+Dec 13 09:45:59 so-ha-prod-VirtualBox kernel: clocksource: tsc-early: mask: 0xffffffffffffffff max_cycles: 0x25a39079a08, max_idle_ns: 440795310461 ns
+Dec 13 09:45:59 so-ha-prod-VirtualBox kernel: NMI watchdog: Perf NMI watchdog permanently disabled
+Dec 13 09:45:59 so-ha-prod-VirtualBox kernel: clocksource: Switched to clocksource kvm-clock
+Dec 13 09:45:59 so-ha-prod-VirtualBox kernel: clocksource: acpi_pm: mask: 0xffffff max_cycles: 0xffffff, max_idle_ns: 2085701024 ns
+Dec 13 09:45:59 so-ha-prod-VirtualBox kernel: clocksource: tsc: mask: 0xffffffffffffffff max_cycles: 0x25a39079a08, max_idle_ns: 440795310461 ns
+Dec 13 09:45:59 so-ha-prod-VirtualBox kernel: clocksource: Switched to clocksource tsc
+Dec 13 09:46:07 so-ha-prod-VirtualBox kernel: clocksource: Long readout interval, skipping watchdog check: cs_nsec: 1135994993 wd_nsec: 1135994990
+Dec 13 09:46:54 so-ha-prod-VirtualBox kernel: clocksource: Long readout interval, skipping watchdog check: cs_nsec: 2360808721 wd_nsec: 2360808436
+Dec 13 09:47:05 so-ha-prod-VirtualBox kernel: workqueue: e1000_watchdog [e1000] hogged CPU for >10000us 4 times, consider switching to WQ_UNBOUND
+Dec 13 09:51:35 so-ha-prod-VirtualBox kernel: audit: type=1400 audit(1797173495.922:270): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="snap.snap-store.packagekit-session-installer" pid=5151 comm="apparmor_parser"
+Dec 13 09:55:44 so-ha-prod-VirtualBox kernel: clocksource: Long readout interval, skipping watchdog check: cs_nsec: 12818765451 wd_nsec: 12818763940
+Dec 13 10:06:47 so-ha-prod-VirtualBox kernel: clocksource: Long readout interval, skipping watchdog check: cs_nsec: 137040121149 wd_nsec: 137040104740

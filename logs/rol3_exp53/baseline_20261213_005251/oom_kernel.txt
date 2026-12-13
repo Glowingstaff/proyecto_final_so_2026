@@ -1,0 +1,2 @@
+[Sun Dec 13 00:22:13 2026] systemd[1]: Listening on systemd-oomd.socket - Userspace Out-Of-Memory (OOM) Killer Socket.
+[Sun Dec 13 00:34:11 2026] rcu: 	Unless rcu_preempt kthread gets sufficient CPU time, OOM is now expected behavior.

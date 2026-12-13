@@ -1,0 +1,128 @@
+Fecha: 2026-12-13T01:28:42-05:00
+===== memory.current =====
+18530304
+===== memory.low =====
+0
+===== memory.high =====
+max
+===== memory.max =====
+33554432
+===== memory.swap.max =====
+0
+===== memory.events =====
+low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+sock_throttled 0
+===== memory.pressure =====
+some avg10=0.00 avg60=0.00 avg300=0.00 total=0
+full avg10=0.00 avg60=0.00 avg300=0.00 total=0
+===== PSI global =====
+some avg10=0.00 avg60=0.00 avg300=0.00 total=29963
+full avg10=0.00 avg60=0.00 avg300=0.00 total=25307
+===== Docker =====
+Running=true ExitCode=0 OOMKilled=false
+Fecha: 2026-12-13T01:28:43-05:00
+===== memory.current =====
+33312768
+===== memory.low =====
+0
+===== memory.high =====
+max
+===== memory.max =====
+33554432
+===== memory.swap.max =====
+0
+===== memory.events =====
+low 0
+high 0
+max 15
+oom 0
+oom_kill 0
+oom_group_kill 0
+sock_throttled 0
+===== memory.pressure =====
+some avg10=0.00 avg60=0.00 avg300=0.00 total=4447
+full avg10=0.00 avg60=0.00 avg300=0.00 total=4447
+===== PSI global =====
+some avg10=0.00 avg60=0.00 avg300=0.00 total=33775
+full avg10=0.00 avg60=0.00 avg300=0.00 total=26371
+===== Docker =====
+Running=true ExitCode=0 OOMKilled=false
+Fecha: 2026-12-13T01:28:44-05:00
+===== memory.current =====
+31518720
+===== memory.low =====
+0
+===== memory.high =====
+max
+===== memory.max =====
+33554432
+===== memory.swap.max =====
+0
+===== memory.events =====
+low 0
+high 0
+max 26
+oom 0
+oom_kill 0
+oom_group_kill 0
+sock_throttled 0
+===== memory.pressure =====
+some avg10=0.00 avg60=0.00 avg300=0.00 total=4528
+full avg10=0.00 avg60=0.00 avg300=0.00 total=4528
+===== PSI global =====
+some avg10=0.00 avg60=0.00 avg300=0.00 total=33842
+full avg10=0.00 avg60=0.00 avg300=0.00 total=26438
+===== Docker =====
+Running=true ExitCode=0 OOMKilled=false
+Fecha: 2026-12-13T01:28:45-05:00
+===== memory.current =====
+31518720
+===== memory.low =====
+0
+===== memory.high =====
+max
+===== memory.max =====
+33554432
+===== memory.swap.max =====
+0
+===== memory.events =====
+low 0
+high 0
+max 26
+oom 0
+oom_kill 0
+oom_group_kill 0
+sock_throttled 0
+===== memory.pressure =====
+some avg10=0.00 avg60=0.00 avg300=0.00 total=4528
+full avg10=0.00 avg60=0.00 avg300=0.00 total=4528
+===== PSI global =====
+some avg10=0.00 avg60=0.00 avg300=0.00 total=33842
+full avg10=0.00 avg60=0.00 avg300=0.00 total=26438
+===== Docker =====
+Running=true ExitCode=0 OOMKilled=false
+Fecha: 2026-12-13T01:28:46-05:00
+===== memory.current =====
+33562624
+===== memory.low =====
+0
+===== memory.high =====
+No disponible
+===== memory.max =====
+No disponible
+===== memory.swap.max =====
+No disponible
+===== memory.events =====
+No disponible
+===== memory.pressure =====
+No disponible
+===== PSI global =====
+some avg10=0.00 avg60=0.00 avg300=0.00 total=34608
+full avg10=0.00 avg60=0.00 avg300=0.00 total=27203
+===== Docker =====
+Running=false ExitCode=137 OOMKilled=true
