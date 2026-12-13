@@ -1,0 +1,10 @@
+# E/S de mysqld desde io.stat del cgroup (rbytes wbytes rios wios) - hey 60 s, c=40, work=12000, 1 replica - 2026-12-13 12:23:03
+antes mysql-master 87605248 17838080 2681 337
+antes mysql-replica 42643456 20729856 1936 531
+  Requests/sec:	24.4049
+  [200]	1850 responses
+  [504]	36 responses
+despues mysql-master 87605248 17838080 2681 337
+despues mysql-replica 42643456 20729856 1936 531
+mysql-master: kB_rd/s=0,00 kB_wr/s=0,00 r/s=0,00 w/s=0,00
+mysql-replica: kB_rd/s=0,00 kB_wr/s=0,00 r/s=0,00 w/s=0,00

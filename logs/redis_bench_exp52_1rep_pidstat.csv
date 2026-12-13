@@ -1,0 +1,7 @@
+escenario,rep,test,rps,avg_latency_ms,min_latency_ms,p50_latency_ms,p95_latency_ms,p99_latency_ms,max_latency_ms
+exp52_1rep_pidstat,1,SET,909.39,7.578,0.064,0.135,0.631,1.383,3000.319
+exp52_1rep_pidstat,1,GET,24131.27,1.894,0.048,0.151,0.511,2.711,485.887
+exp52_1rep_pidstat,2,SET,4937.78,6.954,0.088,0.143,0.679,9.791,3000.319
+exp52_1rep_pidstat,2,GET,27700.83,1.657,0.032,0.159,0.535,2.199,1043.967
+exp52_1rep_pidstat,3,SET,76335.88,0.548,0.032,0.135,0.367,0.879,68.287
+exp52_1rep_pidstat,3,GET,71022.73,0.563,0.024,0.143,0.343,0.951,65.439

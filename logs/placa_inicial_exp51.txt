@@ -1,0 +1,30 @@
+# Placa inicial 2026-12-13 11:50:11 commit=0e22bd7
+nginx-lb      pid=9389    procesos=5   hilos=5    memory.current=4MiB pids.current=5
+nginx-assets  pid=9059    procesos=3   hilos=3    memory.current=3MiB pids.current=3
+app-1         pid=9279    procesos=3   hilos=29   memory.current=44MiB pids.current=29
+redis-master  pid=7419    procesos=1   hilos=7    memory.current=26MiB pids.current=7
+mysql-master  pid=6620    procesos=1   hilos=39   memory.current=434MiB pids.current=39
+## df -h / df -i
+S.ficheros     Tamaño Usados  Disp Uso% Montado en
+/dev/sda2         40G    14G   24G  37% /
+S.ficheros     Nodos-i NUsados NLibres NUso% Montado en
+/dev/sda2      2621440  222739 2398701    9% /
+## free -h
+               total       usado       libre  compartido   búf/caché  disponible
+Mem:           7,3Gi       3,3Gi       1,9Gi       130Mi       2,2Gi       3,9Gi
+Inter:         4,0Gi          0B       4,0Gi
+## iostat -dx (reposo, 3 muestras)
+Linux 7.0.0-44-generic (so-ha-prod) 	13/12/26 	_x86_64_	(4 CPU)
+
+Device            r/s     rkB/s   rrqm/s  %rrqm r_await rareq-sz     w/s     wkB/s   wrqm/s  %wrqm w_await wareq-sz     d/s     dkB/s   drqm/s  %drqm d_await dareq-sz     f/s f_await  aqu-sz  %util
+sda              0,00      0,00     0,00   0,00    0,00     0,00    3,00    180,00    30,00  90,91    2,67    60,00    0,00      0,00     0,00   0,00    0,00     0,00    2,00    3,00    0,01   0,70
+
+
+Device            r/s     rkB/s   rrqm/s  %rrqm r_await rareq-sz     w/s     wkB/s   wrqm/s  %wrqm w_await wareq-sz     d/s     dkB/s   drqm/s  %drqm d_await dareq-sz     f/s f_await  aqu-sz  %util
+sda              0,00      0,00     0,00   0,00    0,00     0,00    0,00      0,00     0,00   0,00    0,00     0,00    0,00      0,00     0,00   0,00    0,00     0,00    0,00    0,00    0,00   0,00
+
+
+Device            r/s     rkB/s   rrqm/s  %rrqm r_await rareq-sz     w/s     wkB/s   wrqm/s  %wrqm w_await wareq-sz     d/s     dkB/s   drqm/s  %drqm d_await dareq-sz     f/s f_await  aqu-sz  %util
+sda            119,00   6108,00     0,00   0,00    0,61    51,33    0,00      0,00     0,00   0,00    0,00     0,00    0,00      0,00     0,00   0,00    0,00     0,00    0,00    0,00    0,07   7,60
+
+
