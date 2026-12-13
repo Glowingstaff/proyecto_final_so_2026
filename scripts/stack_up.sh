@@ -7,6 +7,10 @@ set -euo pipefail
 
 REPLICAS="${1:-3}"
 BUILD_FLAG="${2:-}"
+if [ "${REPLICAS}" = "--build" ]; then
+  REPLICAS=3
+  BUILD_FLAG="--build"
+fi
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 ROOT_DIR="$(cd "${SCRIPT_DIR}/.." && pwd)"
 NET_NAME="ha-net"
@@ -74,6 +78,7 @@ for i in $(seq 1 "${REPLICAS}"); do
     -e MYSQL_USER="${MYSQL_USER:-appuser}" \
     -e MYSQL_PASSWORD="${MYSQL_PASSWORD:-apppass123}" \
     -e MYSQL_DATABASE="${MYSQL_DATABASE:-ha_db}" \
+    -e MYSQL_SSL="${MYSQL_SSL:-true}" \
     so-ha-app:1.0 >/dev/null
 done
 echo "[stack_up] ${REPLICAS} replica(s) de app listas (cpus=${APP_CPUS}, mem=${APP_MEM}, pids=${APP_PIDS}, oom=0)"
