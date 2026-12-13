@@ -13,10 +13,10 @@ case "$MODE" in
 esac
 
 NODE="redis-master"
-REQUESTS="${REDIS_N:-60000}"
-CLIENTS="${REDIS_C:-10}"
-KEY_RANGE="${REDIS_R:-60000}"
-BENCH_TIMEOUT="${REDIS_TIMEOUT:-60}"
+REQUESTS="${REDIS_N:-5000}"
+CLIENTS="${REDIS_C:-5}"
+KEY_RANGE="${REDIS_R:-5000}"
+BENCH_TIMEOUT="${REDIS_TIMEOUT:-30}"
 ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 OUT="$ROOT_DIR/logs/rol3_exp53/${MODE}_$(date +%Y%m%d_%H%M%S)"
 mkdir -p "$OUT"
@@ -120,11 +120,11 @@ case "$MODE" in
         write_cg memory.high max
         ;;
     oom_high)
-        write_cg memory.high 67108864
+        write_cg memory.high 50331648
         ;;
     oom_max)
         write_cg memory.high max
-        write_cg memory.max 100663296
+        write_cg memory.max 50331648
         ;;
 esac
 
